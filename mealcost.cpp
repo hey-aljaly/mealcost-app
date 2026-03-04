@@ -10,7 +10,7 @@ int main() {
     cout << "Enter tip percentage: ";
     cin >> tipPercent;
 
-    double gst = mealCost * 0.06;
+    double gst = mealCost * 0.10;
     double afterGST = mealCost + gst;
     double tip = afterGST * (tipPercent / 100);
     double total = afterGST + tip;
